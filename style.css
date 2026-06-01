@@ -1,0 +1,55 @@
+/* Change font for the whole page and set the background color */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1a1a1a; /* Dark charcoal background */
+    color: #ffffff; /* White text for contrast */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* The Container styling */
+.page-container {
+    background-color: #262626; /* Slightly lighter dark for the box */
+    max-width: 600px;
+    margin: 20px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    border: 1px solid #ffcc00; /* Subtle gold border */
+}
+
+/* Heading styling */
+h1 {
+    color: #ffcc00; /* Cinema Gold color */
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Image styling */
+.theater-img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+/* Paragraph styling */
+p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #dddddd; /* Off-white for better readability */
+    margin-bottom: 15px;
+}
+
+/* Specifc style for the second paragraph */
+.info-text {
+    font-style: italic;
+    color: #bbbbbb;
+}
